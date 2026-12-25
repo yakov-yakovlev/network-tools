@@ -8,9 +8,3 @@ for host in hosts:
         print(host, "->", ip)
     except socket.gaierror:
         print(host, "-> DNS failed")
-
-
-
-
-
-
