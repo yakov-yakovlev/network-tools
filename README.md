@@ -16,6 +16,24 @@ Checks if common ports are open on a host: 22, 80, 443, 3389.
 Run:
 python port_check.py
 
+### subnet_calculator.py
+Shows network address, broadcast, netmask and total hosts for a network.
+
+Run:
+python subnet_calculator.py
+
+### dns_check.py
+Checks DNS resolution for a list of hosts.
+
+Run:
+python dns_check.py
+
+### log_search.py
+Searches a log file for a word, for example ERROR.
+
+Run:
+python log_search.py
+
 ## About me
 NOC Specialist at Bezeq. Cisco CCNA. Studying for CCNP.
 Looking for SOC Analyst Tier 1 roles in central Israel.
